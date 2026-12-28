@@ -11,6 +11,6 @@
   "loggers": ["pydaikin"],
   "requirements": ["pydaikin==2.26.0"],
   "zeroconf": ["_dkapi._tcp.local."],
-  "version": "2026.12.3"
+  "version": "2026.12.4"
 }
 
